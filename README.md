@@ -63,7 +63,13 @@ I build web apps with **React and TypeScript**. I’m studying the **MEAN stack*
 ## 📊 GitHub Analytics
 
 <!-- stats:start -->
-[9 public repositories](https://github.com/Vinit-tala-777?tab=repositories) · [Contribution calendar and activity](https://github.com/Vinit-tala-777#js-contribution-activity)
+| Public repos | Stars received | Current streak | Best in 52 weeks |
+| :---: | :---: | :---: | :---: |
+| **9** | **0** | **1 days** | **1 days** |
+
+![26 contributions in 52 weeks and 16 commit contributions in 12 weeks](./activity.svg)
+
+<sub>Updated 2026-12-18 UTC · Public repos include forks. Streaks count consecutive active days in the last 52 weeks, allowing today to finish.</sub>
 <!-- stats:end -->
 
 ---
