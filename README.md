@@ -60,16 +60,12 @@ I build web apps with **React and TypeScript**. I’m studying the **MEAN stack*
 
 [Explore all repositories →](https://github.com/Vinit-tala-777?tab=repositories)
 
-## 📊 GitHub Analytics
+## 📊 GitHub Stats
 
 <!-- stats:start -->
-| Public repos | Stars received | Current streak | Best in 52 weeks |
-| :---: | :---: | :---: | :---: |
-| **9** | **0** | **1 days** | **1 days** |
+![Vinit Tala’s GitHub stats · 9 public repos · 0 stars · 34 contributions · 1 day current streak · 1 day longest streak](./activity.svg)
 
-![26 contributions in 52 weeks and 16 commit contributions in 12 weeks](./activity.svg)
-
-<sub>Updated 2026-12-18 UTC · Public repos include forks. Streaks count consecutive active days in the last 52 weeks, allowing today to finish.</sub>
+<sub>Updated 2026-12-18 UTC · Activity since January 2024 · Languages by code bytes in my public, non-fork repositories.</sub>
 <!-- stats:end -->
 
 ---
