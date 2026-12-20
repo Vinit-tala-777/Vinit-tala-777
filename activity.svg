@@ -52,15 +52,15 @@
 <text x="834" y="414" fill="#e1f2ff" font-size="21" font-weight="700" text-anchor="middle">Longest Streak</text>
 <text x="834" y="457" fill="#a1c6ef" font-size="16" font-weight="400" text-anchor="middle">08 Jul 2024</text>
 <path d="M481 301 a56 56 0 1 0 38 0" fill="none" stroke="url(#ice)" stroke-width="7" stroke-linecap="round"/><path fill="#77dfff" d="M500 280 C504 294 486 296 492 307 Q500 317 509 306 Q516 297 506 290 Q508 297 503 298 Q507 289 500 280"/>
-<text x="500" y="369" fill="#e1f2ff" font-size="43" font-weight="700" text-anchor="middle">1</text>
+<text x="500" y="369" fill="#e1f2ff" font-size="43" font-weight="700" text-anchor="middle">0</text>
 <text x="500" y="442" fill="#79d7ff" font-size="21" font-weight="700" text-anchor="middle">Current Streak</text>
-<text x="500" y="476" fill="#a1c6ef" font-size="16" font-weight="400" text-anchor="middle">18 Dec 2026</text>
+<text x="500" y="476" fill="#a1c6ef" font-size="16" font-weight="400" text-anchor="middle">No active days</text>
 <text x="26" y="573" fill="#79d7ff" font-size="19" font-weight="700" text-anchor="start">Contribution Activity</text>
 <text x="26" y="610" fill="#e1f2ff" font-size="18" font-weight="400" text-anchor="start">27 contributions</text>
 <text x="26" y="641" fill="#a1c6ef" font-size="16" font-weight="400" text-anchor="start">Last 52 weeks</text>
 <rect x="273.0" y="557.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
-<rect x="273.0" y="570.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
-<rect x="273.0" y="584.0" width="11" height="11" rx="2" fill="#287ef0" stroke="none"/>
+<rect x="273.0" y="570.5" width="11" height="11" rx="2" fill="#287ef0" stroke="none"/>
+<rect x="273.0" y="584.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="273.0" y="597.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="273.0" y="611.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="273.0" y="624.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
@@ -335,20 +335,20 @@
 <rect x="799.5" y="570.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="799.5" y="584.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="799.5" y="597.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
-<rect x="799.5" y="611.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
-<rect x="799.5" y="624.5" width="11" height="11" rx="2" fill="#287ef0" stroke="none"/>
+<rect x="799.5" y="611.0" width="11" height="11" rx="2" fill="#287ef0" stroke="none"/>
+<rect x="799.5" y="624.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="799.5" y="638.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="813.0" y="557.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="813.0" y="570.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="813.0" y="584.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
-<rect x="813.0" y="597.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
-<rect x="813.0" y="611.0" width="11" height="11" rx="2" fill="#2054a0" stroke="none"/>
+<rect x="813.0" y="597.5" width="11" height="11" rx="2" fill="#2054a0" stroke="none"/>
+<rect x="813.0" y="611.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="813.0" y="624.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
-<rect x="813.0" y="638.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
-<rect x="826.5" y="557.0" width="11" height="11" rx="2" fill="#32b8ff" stroke="none"/>
+<rect x="813.0" y="638.0" width="11" height="11" rx="2" fill="#32b8ff" stroke="none"/>
+<rect x="826.5" y="557.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="826.5" y="570.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
-<rect x="826.5" y="584.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
-<rect x="826.5" y="597.5" width="11" height="11" rx="2" fill="#287ef0" stroke="none"/>
+<rect x="826.5" y="584.0" width="11" height="11" rx="2" fill="#287ef0" stroke="none"/>
+<rect x="826.5" y="597.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="826.5" y="611.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="826.5" y="624.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="826.5" y="638.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
@@ -356,8 +356,8 @@
 <rect x="840.0" y="570.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="840.0" y="584.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="840.0" y="597.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
-<rect x="840.0" y="611.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
-<rect x="840.0" y="624.5" width="11" height="11" rx="2" fill="#287ef0" stroke="none"/>
+<rect x="840.0" y="611.0" width="11" height="11" rx="2" fill="#287ef0" stroke="none"/>
+<rect x="840.0" y="624.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="840.0" y="638.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="853.5" y="557.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="853.5" y="570.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
@@ -419,17 +419,17 @@
 <rect x="961.5" y="570.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="961.5" y="584.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="961.5" y="597.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
-<rect x="961.5" y="611.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
-<rect x="961.5" y="624.5" width="11" height="11" rx="2" fill="#9cecff" stroke="none"/>
+<rect x="961.5" y="611.0" width="11" height="11" rx="2" fill="#9cecff" stroke="none"/>
+<rect x="961.5" y="624.5" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="961.5" y="638.0" width="11" height="11" rx="2" fill="#1b3556" stroke="none"/>
 <rect x="26" y="677" width="946" height="1" rx="0" fill="#265080" stroke="none"/>
 <text x="26" y="723" fill="#79d7ff" font-size="21" font-weight="700" text-anchor="start">Weekly Commits</text>
 <text x="26" y="759" fill="#e1f2ff" font-size="18" font-weight="400" text-anchor="start">17 commits</text>
 <text x="26" y="790" fill="#a1c6ef" font-size="16" font-weight="400" text-anchor="start">Last 12 weeks</text>
-<rect x="274" y="809.0" width="46" height="2" rx="3" fill="#265080" stroke="none"/>
-<text x="297" y="800.0" fill="#e1f2ff" font-size="14" font-weight="700" text-anchor="middle">0</text>
-<rect x="333" y="735.5" width="46" height="73.5" rx="3" fill="url(#ice)" stroke="none"/>
-<text x="356" y="726.5" fill="#e1f2ff" font-size="14" font-weight="700" text-anchor="middle">7</text>
+<rect x="274" y="767.0" width="46" height="42.0" rx="3" fill="url(#ice)" stroke="none"/>
+<text x="297" y="758.0" fill="#e1f2ff" font-size="14" font-weight="700" text-anchor="middle">4</text>
+<rect x="333" y="777.5" width="46" height="31.5" rx="3" fill="url(#ice)" stroke="none"/>
+<text x="356" y="768.5" fill="#e1f2ff" font-size="14" font-weight="700" text-anchor="middle">3</text>
 <rect x="392" y="788.0" width="46" height="21.0" rx="3" fill="url(#ice)" stroke="none"/>
 <text x="415" y="779.0" fill="#e1f2ff" font-size="14" font-weight="700" text-anchor="middle">2</text>
 <rect x="451" y="809.0" width="46" height="2" rx="3" fill="#265080" stroke="none"/>

@@ -63,9 +63,9 @@ I build web apps with **React and TypeScript**. I’m studying the **MEAN stack*
 ## 📊 GitHub Stats
 
 <!-- stats:start -->
-![Vinit Tala’s GitHub stats · 9 public repos · 0 stars · 34 contributions · 1 day current streak · 1 day longest streak](./activity.svg)
+![Vinit Tala’s GitHub stats · 9 public repos · 0 stars · 34 contributions · 0 day current streak · 1 day longest streak](./activity.svg)
 
-<sub>Updated 2026-12-19 UTC · Activity since January 2024 · Languages by code bytes in my public, non-fork repositories.</sub>
+<sub>Updated 2026-12-20 UTC · Activity since January 2024 · Languages by code bytes in my public, non-fork repositories.</sub>
 <!-- stats:end -->
 
 ---
